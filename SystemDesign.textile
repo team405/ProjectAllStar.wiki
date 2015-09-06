@@ -14,37 +14,54 @@
 　　スライド→サーバ
 　　rank.php
 　　引数: {出題番号}
+　　引数: {quesID:number}numberは0から
 　　戻り値: {[ユーザID,ユーザ名,回答時間]}
+　　戻り値: {rank[{userID:number,userName:string,ansSec:number}:object]:array,result:string}:object
 
 　・総合ランキング表示
 　　スライド→サーバ
 　　allrank.php
 　　引数: {}
 　　戻り値: {[ユーザID,ユーザ名,正解数,正解回答時間合計]}
+　　戻り値: {allrank[{userID:number,userName:string,correctSum:number,ansSecSum:number}:object]:array,result:string}:object
 　　　
 　・回答送信
 　　モバイル→サーバ
 　　choice.php
 　　引数: {ユーザID,回答}
-　　戻り値: {ok or ng}
+　　引数: {userID:number,choice:Number}
+　　戻り値: {result:string}:object
 　　
 
 　・出題
 　　スライド→サーバ
 　　ques.php
 　　引数: {出題番号}
-　　戻り値: {前説種別,場所,出題種別,[場所,場所,場所,場所],問題文}
+　　引数: {quesID:number}
+　　戻り値: {前説種別,前説パス(テキストのみの時はダミー),前説テキストパス,出題種別,出題パス,問題文パス,秒数}
+　　戻り値: {preKind:string,prePath:string,preTextPath:string,quesKind:string,quesPath:string,quesTextPath:string,quesSec:number,result:string}:object
 
-※問題種別…movie,picture,intro,text
+※パターンとしては以下
+1.動画+テキスト→4択
+2.音楽+テキスト→4択
+3.画像+テキスト→4択
+4.テキスト→4択
+
+※問題種別…movie,intro,picture,text
 
 
 　・正解
 　　ans.php
 　　スライド→サーバ
 　　引数: {出題番号}
-　　戻り値: {回答番号,[テキスト,テキスト,テキスト,テキスト][人数,人数,人数,人数]}
+　　引数: {quesID:number}
+　　戻り値: {正解番号,[テキスト,テキスト,テキスト,テキスト],[人数,人数,人数,人数]}
+　　戻り値: {correctID:number,ansText:array<string>,ansSum:array<number>,result:string}:object
+　　　※テキストに何も入ってない場合は表示しない
 
 　・ログイン
 　　login.php
 　　引数: {ユーザ名}
-　　戻り値: {ok or ng,ユーザID}
+　　引数: {userName:string}
+　　戻り値: {ok or ng,ユーザID}}
+　　戻り値: {userID:number,result:string}:object
