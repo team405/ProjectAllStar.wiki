@@ -65,6 +65,15 @@
    引数: {quesID:number,preKind:string,prePath:string,preTextPath:string,quesKind:string,quesPath:string,quesTextPath:string,quesSec:number,ansText:array<string>,correctID:number}
    戻り値: {result:bool,resultdesc:string}:object
 
+・マイページ
+　mypage.php
+ 引数：{userID:string}
+ 戻り値：{contentID:number,contentName:string}:object
+
+・新規ユーザ登録
+　regster.php
+　引数：{userName,userID,password}
+　戻り値：{result:bool,resultdesc:string}
 
 ◆モバイル用
 
