@@ -72,7 +72,7 @@
 
 ・新規ユーザ登録
 　regster_a.php
-　引数：{userName,userID,password}
+　引数：{userID,password}
 　戻り値：{result:bool,resultdesc:string}
 
 ◆モバイル用
