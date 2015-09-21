@@ -62,7 +62,7 @@
 
  ・コンテンツ登録
    cont_register.php
-   引数: {quesID:number,preKind:string,prePath:string,preTextPath:string,quesKind:string,quesPath:string,quesTextPath:string,quesSec:number,ansText:array<string>,correctID:number}
+   引数：{quesID:number,preKind:string,prePath:string,preTextPath:string,quesKind:string,quesPath:string,quesTextPath:string,quesSec:number,ansText:array<string>,correctID:number}
    戻り値: {result:bool,resultdesc:string}:object
 
 ・マイページ
@@ -71,7 +71,7 @@
  戻り値：{contentID:number,contentName:string}:object
 
 ・新規ユーザ登録
-　regster.php
+　regster_a.php
 　引数：{userName,userID,password}
 　戻り値：{result:bool,resultdesc:string}
 
