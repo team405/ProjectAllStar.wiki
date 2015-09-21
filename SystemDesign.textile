@@ -68,7 +68,7 @@
 ・マイページ
 　mypage.php
  引数：{userID:string}
- 戻り値：{contentID:number,contentName:string}:object
+ 戻り値：{result:bool,resultdesc:bool,contents:array<object>{contentID:number,contentName:string}}:object
 
 ・新規ユーザ登録
 　regster_a.php
