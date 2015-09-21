@@ -62,7 +62,7 @@
 
  ・コンテンツ登録
    cont_register.php
-   引数: {quesID:number,preKind:string,prePath:string,preTextPath:string,quesKind:string,quesPath:string,quesTextPath:string,quesSec:number,result:string}
+   引数: {quesID:number,preKind:string,prePath:string,preTextPath:string,quesKind:string,quesPath:string,quesTextPath:string,quesSec:number,ansText:array<string>,correctID:number}
    戻り値: {result:bool,resultdesc:string}:object
 
 
