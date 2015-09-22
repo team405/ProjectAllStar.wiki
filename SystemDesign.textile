@@ -72,7 +72,7 @@
  ※{"result":true,"resultdesc":"","contents":[{"contentID":0,"contentName":"イベント1"},{"contentID":1,"contentName":"イベント2"},{"contentID":2,"contentName":"イベント3"}]}
 
 ・新規ユーザ登録
-　regster_a.php
+　register_a.php
 　引数：{userID,password}
 　戻り値：{result:bool,resultdesc:string}
 
