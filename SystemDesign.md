@@ -22,8 +22,8 @@
 * 引数: {出題番号}
 * 引数: `{userID:string,contentID:number,quesID:number}`
 * 戻り値: {前説種別,前説パス(テキストのみの時はダミー),前説テキストパス,出題種別,出題パス,問題文パス,秒数}
-* 戻り値: `{preKind:string,prePath:string,preTextPath:string,quesKind:string,quesPath:string,quesTextPath:string,quesSec:number,result:bool,resultdesc:string}:object`
-
+* 戻り値: `{preKind:string,preText:string,quesText:string,choiceKind:string,choiceText:array[4]<string>,quesSec:number,result:bool,resultdesc:string}:object`
+※前説が画像の時は、パスはjavascript側で生成する。問題が画像の時は、選択肢1～4はなにも入らない
 ※パターンとしては以下
     1.動画+テキスト→4択
     2.音楽+テキスト→4択
