@@ -34,7 +34,7 @@
 
 ## 開始
 * スライド→サーバ
-* player.php
+* start.php
 * 引数: {出題番号}
 * 引数: `{userID:string,contentID:number,quesID:number}`
 * 戻り値: {ok or ng}
