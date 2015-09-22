@@ -28,7 +28,7 @@ userID,contentID,contentName
 
 * userID…管理者のユーザ名
 * contentID…0から始まるコンテンツID
-* questionID…0から始まるコンテンツ内で一意な問題番号
+* quesID…0から始まるコンテンツ内で一意な問題番号
 * 
 * 
 * preKind…前説種別→config.iniに存在…picture,text,movie,sound
