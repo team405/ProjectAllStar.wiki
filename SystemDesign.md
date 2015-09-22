@@ -37,7 +37,7 @@
 * ans.php
 * スライド→サーバ
 * 引数: {出題番号}
-* 引数: `{quesID:number}`
+* 引数: `{userID:string,contentID:number,quesID:number}`
 * 戻り値: {正解番号,[テキスト,テキスト,テキスト,テキスト],[人数,人数,人数,人数]}
 * 戻り値: `{correctID:number,ansText:array<string>,ansSum:array<number>,result:bool,resultdesc:string}:object`
 * ※テキストに何も入ってない場合は表示しない
