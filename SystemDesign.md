@@ -32,6 +32,13 @@
 
 ※問題種別…movie,intro,picture,text
 
+## 開始
+* スライド→サーバ
+* player.php
+* 引数: {出題番号}
+* 引数: `{userID:string,contentID:number,quesID:number}`
+* 戻り値: {ok or ng}
+* 戻り値: `{result:bool,resultDesc:string}:object`
 
 ## 正解
 * ans.php
