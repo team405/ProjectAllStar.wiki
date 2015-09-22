@@ -18,7 +18,7 @@ userID,contentID,contentName
     * starttimestamp.csv・・・管理から開始タイミングでクエスチョンIDとタイムスタンプ
     * answer.csv・・・モバイルから次々とユーザNumber、回答Number、タイムスタンプだけがaddされていく
     * クエスチョンIDフォルダ(数字)
-      * config.ini・・・この中に、preKind:string,quesKind:string,correctID,quesSec,ansText1,ansText2,ansText3,ansText4
+      * config.ini・・・この中に、preKind:string,quesKind:string,quesSec,ansText1,ansText2,ansText3,ansText4,correctID
       * 0.jpg・・・前説画像用。
       * 1.jpg・・・テキスト問題の時は1.txt。
       * 2.jpg
