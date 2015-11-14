@@ -70,7 +70,12 @@
 ## 新規ユーザ登録
 * register_a.php
 * 引数：`{userID,password}`
-* 戻り値：`{result:bool,resultdesc:string}`
+* 戻り値：`{result:bool,resultdesc:string}:object`
+
+## 新規ユーザ登録
+* viewuser.php
+* 引数：`{contentID}`
+* 戻り値：`{user[{mobileName:string}:object]:array,result:bool,resultdesc:string}:object`
 
 ## -モバイル用
 
