@@ -90,7 +90,7 @@
 ## 回答送信
 * モバイル→サーバ
 * choice.php
-* 引数: {ユーザID,回答}
-* 引数: `{userNumber:number,choice:Number}`
+* 引数: {ユーザID,コンテンツID,回答}
+* 引数: `{userNumber:number,コンテンツID,choice:Number}`
 * 戻り値: `{result:bool,resultdesc:string}:object`
 * 
