@@ -14,7 +14,7 @@ set password for 'dbsmaq'@'localhost' = password('ufbn516');
   `adminPass` varchar(50) NOT NULL COMMENT '司会者ユーザパスワード',
   `adminName` varchar(255) DEFAULT NULL,
   PRIMARY KEY (`adminUid`)
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COMMENT='司会者ユーザ' ;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='司会者ユーザ' ;
 
 CREATE TABLE `dbsmaq`.`ansTime` (
   `contentID` int(5) NOT NULL COMMENT 'コンテンツID',
