@@ -1,5 +1,6 @@
 mysqlインストール後にmysqlのローカルDBにrootユーザでログインし、以下のコマンドを実行
 
+※2016/3/20 更新
 
 create database dbsmaq;
 
@@ -9,35 +10,10 @@ grant all on dbsmaq.* to 'dbsmaq'@'localhost';
 
 set password for 'dbsmaq'@'localhost' = password('ufbn516');
 
- CREATE TABLE `dbsmaq`.`adminUser` (
-  `adminUid` varchar(50) NOT NULL COMMENT '司会者ユーザID',
-  `adminPass` varchar(50) NOT NULL COMMENT '司会者ユーザパスワード',
-  `adminName` varchar(255) DEFAULT NULL,
-  PRIMARY KEY (`adminUid`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='司会者ユーザ' ;
-
-CREATE TABLE `dbsmaq`.`ansTime` (
-  `contentID` int(5) NOT NULL COMMENT 'コンテンツID',
-  `mobileUnum` int(5) NOT NULL COMMENT 'モバイルユーザ番号',
-  `answerNum` int(1) NOT NULL COMMENT '回答番号',
-  `answerTimeStamp` double(16,4) NOT NULL COMMENT '回答タイムスタンプ',
-  PRIMARY KEY (`mobileUnum`,`answerTimeStamp`)
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COMMENT='回答時間'  ;
-
-CREATE TABLE `dbsmaq`.`mobileUser` (
-  `mobileUnum` int(5) NOT NULL COMMENT 'モバイルユーザ番号',
-  `contentID` int(5) NOT NULL COMMENT 'コンテンツID',
-  `mobileName` varchar(50) NOT NULL COMMENT 'モバイルユーザ名',
-  `mobilePass` varchar(50) NOT NULL COMMENT 'モバイルパスワード',
-  PRIMARY KEY (`mobileUnum`,`contentID`)
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COMMENT='モバイルユーザ'      ;
-
-CREATE TABLE `dbsmaq`.`question` (
+CREATE TABLE  `dbsmaq`.`question` (
   `adminUid` varchar(50) NOT NULL COMMENT 'コンテンツID',
   `contentID` int(5) NOT NULL COMMENT 'モバイルユーザ番号',
   `quesNum` int(2) NOT NULL COMMENT '質問番号',
-  `contentName` varchar(90) NOT NULL COMMENT 'コンテンツ名',
-  `quesLinNum` int(2) NOT NULL COMMENT '最大出題数',
   `preKind` varchar(90) NOT NULL COMMENT '前説種別',
   `preText` varchar(90) NOT NULL COMMENT '前説分',
   `quesKind` varchar(90) NOT NULL COMMENT '質問種別',
@@ -53,5 +29,32 @@ CREATE TABLE `dbsmaq`.`question` (
   `correctText3` varchar(90) DEFAULT NULL COMMENT '回答テキスト3',
   `correctText4` varchar(90) DEFAULT NULL COMMENT '回答テキスト4',
   `startTimeStamp` double(16,4) DEFAULT NULL COMMENT '開始タイムスタンプ',
+  `demo` bit(1) NOT NULL DEFAULT b'0',
+  `remove` bit(1) NOT NULL DEFAULT b'0',
   PRIMARY KEY (`adminUid`,`contentID`,`quesNum`)
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COMMENT='問題情報';
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='問題情報';
+
+CREATE TABLE `dbsmaq`.`mobileUser` (
+  `mobileUnum` int(5) NOT NULL COMMENT 'モバイルユーザ番号',
+  `contentID` int(5) NOT NULL COMMENT 'コンテンツID',
+  `mobileName` varchar(50) NOT NULL COMMENT 'モバイルユーザ名',
+  `mobilePass` varchar(50) NOT NULL COMMENT 'モバイルパスワード',
+  `loginTimeStamp` double(16,4) DEFAULT NULL,
+  PRIMARY KEY (`mobileUnum`,`contentID`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='モバイルユーザ';
+
+
+CREATE TABLE `dbsmaq`.`ansTime` (
+  `contentID` int(5) NOT NULL COMMENT 'コンテンツID',
+  `mobileUnum` int(5) NOT NULL COMMENT 'モバイルユーザ番号',
+  `answerNum` int(1) NOT NULL COMMENT '回答番号',
+  `answerTimeStamp` double(16,4) NOT NULL COMMENT '回答タイムスタンプ',
+  PRIMARY KEY (`mobileUnum`,`answerTimeStamp`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='回答時間' ;
+
+CREATE TABLE  `dbsmaq`.`adminUser` (
+  `adminUid` varchar(50) NOT NULL COMMENT '司会者ユーザID',
+  `adminPass` varchar(50) NOT NULL COMMENT '司会者ユーザパスワード',
+  `adminName` varchar(255) DEFAULT NULL,
+  PRIMARY KEY (`adminUid`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COMMENT='司会者ユーザ';
