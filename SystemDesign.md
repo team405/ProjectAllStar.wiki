@@ -3,15 +3,15 @@
 ## ランキング表示
 * スライド→サーバ
     rank.php
-* 引数: {出題番号}
-* 引数: `{quesID:number}`numberは0から
+* 引数: {ユーザID,コンテンツID,出題番号}
+* 引数: `{userID:string,contentID:number,quesID:number}`quesIDは0から
 * 戻り値: {[ユーザID,ユーザ名,回答時間]}
 * 戻り値: `{rank[{userID:number,userName:string,ansSec:number}:object]:array,result:bool,resultdesc:string}:object`
 
 ## 総合ランキング表示
 * スライド→サーバ
 * allrank.php
-* 引数: `{}`
+* 引数: `{userID:string,contentID:number}`
 * 戻り値: {[ユーザID,ユーザ名,正解数,正解回答時間合計]}
 * 戻り値: `{allrank[{userID:number,userName:string,correctSum:number,ansSecSum:number}:object]:array,result:bool,resultdesc:string}:object`
 * 　
