@@ -11,9 +11,11 @@
 * 戻り値: `{rank[{userID:number,userName:string,ansSec:number}:object]:array,result:bool,resultdesc:string}:object`
 
 ## 総合ランキング表示
+```
+総合ランキングを表示する
+```
 * スライド→サーバ
 * allrank.php
-* 説明: 総合ランキングを表示する
 * 引数: `{userID:string,contentID:number}`
 * 戻り値: {[ユーザID,ユーザ名,正解数,正解回答時間合計]}
 * 戻り値: `{allrank[{userID:number,userName:string,correctSum:number,ansSecSum:number}:object]:array,result:bool,resultdesc:string}:object`
