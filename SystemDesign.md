@@ -1,8 +1,7 @@
-
 # サーバ要件 -管理用
 ## ランキング表示
 * スライド→サーバ
-    rank.php
+* rank.php
 * 引数: {ユーザID,コンテンツID,出題番号}
 * 引数: `{userID:string,contentID:number,quesID:number}`quesIDは0から
 * 戻り値: {[ユーザID,ユーザ名,回答時間]}
@@ -49,20 +48,18 @@
 * 戻り値: `{correctID:number,ansText:array<string>,ansSum:array<number>,result:bool,resultdesc:string}:object`
 * ※テキストに何も入ってない場合は表示しない
 
-
-
 ## 管理ログイン
 * login_a.php
 * 引数: `{userID:string,password:string}`
 * 戻り値: `{result:bool,resultdesc:string}:object`
 
 ## コンテンツ登録
-* cont_register.php
+* content_creatre.php
 * 引数：`{quesID:number,preKind:string,prePath:string,preTextPath:string,quesKind:string,quesPath:string,quesTextPath:string,quesSec:number,ansText:array<string>,correctID:number}`
 * 戻り値: `{result:bool,resultdesc:string}:object`
 
-## 問題登録
-* ques_register.php
+## 問題登録（問題更新）
+* ques_create.php
 * 引数：`{demo:number,preKind:string,preText:string,prePic:file,preIntro:file,preMovie:file,quesText:string,choiceKind:string,choiceText1:string,choiceText2:string,choiceText3:string,choiceText4:string,quesSec:number,choicePic1:file,choicePic2:string,choicePic3:file,choicePic4:file,ansText1:string,ansText2:string,ansText3:string,ansText4:string,correctNum:number,contentid:number,quesid:number}`
 * 戻り値: `{result:bool,resultdesc:string}:object`
 
@@ -77,12 +74,12 @@
 * 引数：`{userID,password}`
 * 戻り値：`{result:bool,resultdesc:string}:object`
 
-## 新規ユーザ登録
+## ログイン済みユーザ表示
 * viewuser.php
 * 引数：`{contentID}`
 * 戻り値：`{user[{mobileName:string}:object]:array,result:bool,resultdesc:string}:object`
 
-## -モバイル用
+# -モバイル用
 
 ## モバイルログイン
 * login_m.php
@@ -98,4 +95,3 @@
 * 引数: {ユーザID,コンテンツID,回答}
 * 引数: `{userNumber:number,コンテンツID,choice:Number}`
 * 戻り値: `{result:bool,resultdesc:string}:object`
-* 
