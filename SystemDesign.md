@@ -2,6 +2,7 @@
 ## ランキング表示
 * スライド→サーバ
 * rank.php
+* 説明: 各問題ごとのランキング上位20名を表示する
 * 引数: {ユーザID,コンテンツID,出題番号}
 * 引数: `{userID:string,contentID:number,quesID:number}`quesIDは0から
 * 戻り値: {[ユーザID,ユーザ名,回答時間]}
@@ -10,6 +11,7 @@
 ## 総合ランキング表示
 * スライド→サーバ
 * allrank.php
+* 説明: 総合ランキングを表示する
 * 引数: `{userID:string,contentID:number}`
 * 戻り値: {[ユーザID,ユーザ名,正解数,正解回答時間合計]}
 * 戻り値: `{allrank[{userID:number,userName:string,correctSum:number,ansSecSum:number}:object]:array,result:bool,resultdesc:string}:object`
@@ -18,6 +20,7 @@
 ## 出題
 * スライド→サーバ
 * ques.php
+* 説明: 問題情報を１問ごとに取得する
 * 引数: {出題番号}
 * 引数: `{userID:string,contentID:number,quesID:number}`
 * 戻り値: {前説種別,前説パス(テキストのみの時はダミー),前説テキストパス,出題種別,出題パス,問題文パス,秒数}
@@ -27,13 +30,14 @@
     1.動画+テキスト→4択
     2.音楽+テキスト→4択
     3.画像+テキスト→4択
-    4.テキスト→4択
+    4.テキスト+テキスト→4択
 
 ※問題種別…movie,intro,picture,text
 
 ## 開始
 * スライド→サーバ
 * start.php
+* 説明: 問題を開始した時刻をquestionテーブルに登録する
 * 引数: {出題番号}
 * 引数: `{userID:string,contentID:number,quesID:number}`
 * 戻り値: {ok or ng}
@@ -42,6 +46,7 @@
 ## 正解
 * ans.php
 * スライド→サーバ
+* 説明: 正解の番号と回答者数を表示する（キーボードで［1−4］を入力した場合、入力した番号が正解になる）
 * 引数: {出題番号}
 * 引数: `{userID:string,contentID:number,quesID:number}`
 * 戻り値: {正解番号,[テキスト,テキスト,テキスト,テキスト],[人数,人数,人数,人数]}
@@ -50,16 +55,19 @@
 
 ## 管理ログイン
 * login_a.php
+* 説明: PC用画面のログイン
 * 引数: `{userID:string,password:string}`
 * 戻り値: `{result:bool,resultdesc:string}:object`
 
 ## コンテンツ登録
 * content_creatre.php
+* 説明: コンテンツ登録用（タイトルに利用する表紙をアップロードし、保存する）
 * 引数：`{quesID:number,preKind:string,prePath:string,preTextPath:string,quesKind:string,quesPath:string,quesTextPath:string,quesSec:number,ansText:array<string>,correctID:number}`
 * 戻り値: `{result:bool,resultdesc:string}:object`
 
 ## 問題登録（問題更新）
 * ques_create.php
+* 説明: 問題情報を登録／更新する（$updKind="create"の場合は追加、それ以外は修正）
 * 引数：`{demo:number,preKind:string,preText:string,prePic:file,preIntro:file,preMovie:file,quesText:string,choiceKind:string,choiceText1:string,choiceText2:string,choiceText3:string,choiceText4:string,quesSec:number,choicePic1:file,choicePic2:string,choicePic3:file,choicePic4:file,ansText1:string,ansText2:string,ansText3:string,ansText4:string,correctNum:number,contentid:number,quesid:number}`
 * 戻り値: `{result:bool,resultdesc:string}:object`
 
